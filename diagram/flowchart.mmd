@@ -1,0 +1,20 @@
+flowchart TD
+  A([Mulai]) --> B[/Buka aplikasi PPDB/]
+  B --> C[/Isi formulir pendaftaran/]
+  C --> D[Periksa kelengkapan dan format data]
+  D --> E{Data valid?}
+  E -- Tidak --> F[/Tampilkan pesan kesalahan/]
+  F --> C
+  E -- Ya --> G[/Tampilkan konfirmasi data/]
+  G --> H{Pengguna menyetujui?}
+  H -- Tidak --> C
+  H -- Ya --> I[Validasi ulang di PHP]
+  I --> J{NISN tersedia?}
+  J -- Tidak --> K[/Tampilkan pesan NISN sudah terdaftar/]
+  K --> C
+  J -- Ya --> L[Simpan data ke MySQL]
+  L --> M{Penyimpanan berhasil?}
+  M -- Tidak --> N[/Tampilkan pesan gagal/]
+  N --> C
+  M -- Ya --> O[/Tampilkan hasil pendaftaran/]
+  O --> P([Selesai])

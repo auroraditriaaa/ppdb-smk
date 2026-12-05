@@ -1,0 +1,18 @@
+flowchart TD
+  A([Mulai]) --> B[Calon siswa membuka halaman utama]
+  B --> C[Memilih tombol Daftar Sekarang]
+  C --> D[ Mengisi formulir pendaftaran ]
+  D --> E[Memeriksa kelengkapan dan format data]
+  E --> F{Data valid?}
+  F -- Tidak --> G[Tampilkan pesan kesalahan]
+  G --> D
+  F -- Ya --> H[Tampilkan ringkasan konfirmasi]
+  H --> I{Setuju mengirim?}
+  I -- Tidak --> D
+  I -- Ya --> J[PHP memvalidasi ulang data]
+  J --> K{NISN sudah terdaftar?}
+  K -- Ya --> L[Tampilkan pesan NISN duplikat]
+  L --> D
+  K -- Tidak --> M[Simpan data dengan prepared statement]
+  M --> N[Tampilkan hasil pendaftaran]
+  N --> O([Selesai])

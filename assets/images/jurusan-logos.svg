@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="logo-rpl" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#eef3ff" stroke="#dbe5f8" stroke-width="2"/>
+    <path d="m38 31-15 17 15 17M62 31l15 17-15 17M57 27 43 69" fill="none" stroke="#2854b8" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    <text x="50" y="84" fill="#172f70" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5" text-anchor="middle">RPL</text>
+  </symbol>
+  <symbol id="logo-tkj" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#eef3ff" stroke="#dbe5f8" stroke-width="2"/>
+    <path d="M32 42 49 30l18 13-1 20-17 10-17-10zM32 42l34 21M49 30v43M67 43 32 62" fill="none" stroke="#2854b8" stroke-linejoin="round" stroke-width="3"/>
+    <circle cx="32" cy="42" r="5" fill="#ef765f"/><circle cx="49" cy="30" r="5" fill="#2854b8"/><circle cx="67" cy="43" r="5" fill="#ef765f"/><circle cx="66" cy="63" r="5" fill="#2854b8"/><circle cx="49" cy="73" r="5" fill="#ef765f"/><circle cx="32" cy="62" r="5" fill="#2854b8"/>
+    <text x="50" y="89" fill="#172f70" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="middle">TKJ</text>
+  </symbol>
+  <symbol id="logo-dkv" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#fff2ee" stroke="#f4ddd7" stroke-width="2"/>
+    <path d="m31 61 5-18 25-25 16 16-25 25-18 5z" fill="#fff" stroke="#2854b8" stroke-linejoin="round" stroke-width="3"/>
+    <path d="m58 23 16 16M36 58l12 12M26 70c-4 5-1 10 5 9 3-1 5-4 5-8" fill="none" stroke="#ef765f" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <circle cx="30" cy="31" r="4" fill="#ef765f"/><circle cx="71" cy="58" r="4" fill="#2854b8"/>
+    <text x="50" y="91" fill="#172f70" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="middle">DKV</text>
+  </symbol>
+  <symbol id="logo-tpm" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#eef3ff" stroke="#dbe5f8" stroke-width="2"/>
+    <path d="m50 20 7 5 8-2 4 8 8 4-2 9 5 7-5 7 2 9-8 4-4 8-8-2-7 5-7-5-8 2-4-8-8-4 2-9-5-7 5-7-2-9 8-4 4-8 8 2z" fill="#dbe5f8" stroke="#2854b8" stroke-linejoin="round" stroke-width="3"/>
+    <circle cx="50" cy="50" r="13" fill="#fff" stroke="#ef765f" stroke-width="4"/>
+    <path d="M50 37v-8M63 50h8M50 63v8M37 50h-8" stroke="#2854b8" stroke-linecap="round" stroke-width="4"/>
+    <text x="50" y="91" fill="#172f70" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="middle">TPM</text>
+  </symbol>
+  <symbol id="logo-tpl" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#fff2ee" stroke="#f4ddd7" stroke-width="2"/>
+    <path d="m31 29 10 10-9 9 20 20M69 29 59 39l9 9-20 20" fill="none" stroke="#2854b8" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+    <path d="m50 20 3 8-3 5-3-5zM77 52l-8 3-5-3 5-3zM27 58l8-3 5 3-5 3z" fill="#ef765f"/>
+    <path d="m50 44 4 6-4 6-4-6z" fill="#ef765f"/>
+    <text x="50" y="89" fill="#172f70" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="middle">TPL</text>
+  </symbol>
+  <symbol id="logo-tsm" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#eef3ff" stroke="#dbe5f8" stroke-width="2"/>
+    <circle cx="31" cy="60" r="11" fill="none" stroke="#2854b8" stroke-width="4"/><circle cx="69" cy="60" r="11" fill="none" stroke="#2854b8" stroke-width="4"/>
+    <path d="m31 60 14-20 12 20H31l10-13 18 2 10 11M44 40h10M56 60l9-20h9M38 40h8" fill="none" stroke="#ef765f" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <text x="50" y="90" fill="#172f70" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="middle">TSM</text>
+  </symbol>
+  <symbol id="logo-tab" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#eef3ff" stroke="#dbe5f8" stroke-width="2"/>
+    <path d="M25 62h49M31 62V49h25l9 13M37 49V37h17l8 12M54 37l10-9 9 5-8 9M65 28l5-6 7 2-4 8" fill="none" stroke="#2854b8" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+    <path d="M28 66h45" stroke="#ef765f" stroke-linecap="round" stroke-width="5"/>
+    <circle cx="38" cy="69" r="5" fill="#fff" stroke="#172f70" stroke-width="3"/><circle cx="61" cy="69" r="5" fill="#fff" stroke="#172f70" stroke-width="3"/>
+    <text x="50" y="90" fill="#172f70" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="middle">TAB</text>
+  </symbol>
+  <symbol id="logo-tbkr" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#fff2ee" stroke="#f4ddd7" stroke-width="2"/>
+    <path d="M20 59h8l7-18h32l12 18h4v11H20z" fill="#fff" stroke="#2854b8" stroke-linejoin="round" stroke-width="3"/>
+    <path d="m39 44-5 13h20V44zM58 44v13h19l-9-13z" fill="#dbe5f8" stroke="#2854b8" stroke-linejoin="round" stroke-width="2"/>
+    <path d="M57 44v14M28 62h52" stroke="#ef765f" stroke-width="3"/>
+    <circle cx="35" cy="70" r="6" fill="#172f70"/><circle cx="70" cy="70" r="6" fill="#172f70"/>
+    <text x="50" y="91" fill="#172f70" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1" text-anchor="middle">TBKR</text>
+  </symbol>
+  <symbol id="logo-tkr" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="46" fill="#eef3ff" stroke="#dbe5f8" stroke-width="2"/>
+    <path d="M18 57h8l8-17h33l13 17h4v12H18z" fill="#fff" stroke="#2854b8" stroke-linejoin="round" stroke-width="3"/>
+    <path d="m37 44-6 11h20V44zM56 44v11h19l-9-11z" fill="#dbe5f8" stroke="#2854b8" stroke-linejoin="round" stroke-width="2"/>
+    <circle cx="34" cy="69" r="6" fill="#172f70"/><circle cx="71" cy="69" r="6" fill="#172f70"/>
+    <path d="M22 61h5M78 61h4" stroke="#ef765f" stroke-linecap="round" stroke-width="4"/>
+    <text x="50" y="90" fill="#172f70" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" text-anchor="middle">TKR</text>
+  </symbol>
+</svg>
